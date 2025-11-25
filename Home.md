@@ -5,7 +5,10 @@ Turo is a tutorship platform with personalized learning and gamification element
 # Interface
 This is student's main interface, consisting of course materials and assessment tasks.
 
-<img width="800" height="488" alt="Screenshot 2025-11-24 at 22-03-21 Grade 7 Math - Turo" src="https://github.com/user-attachments/assets/7f16d1ea-d21f-438e-ac34-4cd092c5945a" />
+<img width="800" height="309" alt="Screenshot 2025-11-25 at 08-53-49 My Courses - Turo" src="https://github.com/user-attachments/assets/aa559000-991c-4b54-8d06-ddcbe9bf14ca" />
+
+<img width="800" height="431" alt="Screenshot 2025-11-25 at 08-53-33 Module 1 - Sets - Turo" src="https://github.com/user-attachments/assets/12399891-f944-4490-a08f-6e4f5a61da8d" />
+
 
 <img width="800" height="387" alt="Screenshot 2025-11-24 at 22-03-21 Grade 7 Math - Turo" src="https://github.com/user-attachments/assets/b7ab710a-6943-425b-a327-0bfc01976128" />
 
