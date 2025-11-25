@@ -41,4 +41,5 @@ The achievements system also add engagements for students by performing well on 
 
 <img width="800" height="1131" alt="3" src="https://github.com/user-attachments/assets/f24e8c7f-fc97-40f9-98e0-4ac98f3156ac" />
 
-
+# Technicalities
+Turo uses an MVC Model.
